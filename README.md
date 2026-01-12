@@ -3,7 +3,9 @@ This is my Antigravity adaption of [coleam00/context-engineering-intro](https://
 
 ## Setup
 1. Copy `.agent` and `PRPs` to your project root
-2. Modify the files to adapt to your framework and preferences
+2. (Optional) Modify the following files to adapt to your framework and preferences:
+   - `PRPs/TEMPLATE.md` is the base template used for all generated PRPs
+   - `.agent/workflows` contains the two workflows
 
 ## Generate and Execute a PRP
 1. Describe your feature in `INITIAL.md`
